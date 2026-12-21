@@ -89,7 +89,7 @@ void barker_step_dd(arma::vec& ll_olds,
                     std::vector<FastRNG>& rngs,
                     int p, int N, int cores,
                     LLGradFn&& eval_ll_grad) {
-  const int nthreads = std::max(1, cores);
+  [[maybe_unused]] const int nthreads = std::max(1, cores);
 #pragma omp parallel num_threads(nthreads)
   {
     std::vector<double> th_cand(p), dx_buf(p), z_buf(p);
@@ -140,7 +140,7 @@ void barker_step_vd(arma::vec& ll_olds,
                     int bud_microsteps,
                     VDLLGradFn&& eval_vd_ll_grad) {
   const int pm1 = p - 1;
-  const int nthreads = std::max(1, cores);
+  [[maybe_unused]] const int nthreads = std::max(1, cores);
 #pragma omp parallel num_threads(nthreads)
   {
     std::vector<double> th_cand(p), dx_buf(p), z_buf(p);

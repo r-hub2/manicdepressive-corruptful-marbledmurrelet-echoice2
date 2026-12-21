@@ -255,7 +255,7 @@ Rcpp::List run_dd_mcmc(arma::vec const& XX,
         }
         // Refresh cached gradients after screening updates for gradient samplers
         if (sampler != SamplerKind::RWMH) {
-          const int nthreads = std::max(1, cores);
+          [[maybe_unused]] const int nthreads = std::max(1, cores);
 #pragma omp parallel for schedule(static) num_threads(nthreads)
           for (int n = 0; n < N; ++n) {
             ll_olds(n) = eval_ll_grad(n, theta_temp.colptr(n), ds.resp[n], g_ll_olds.colptr(n));
@@ -608,7 +608,7 @@ Rcpp::List run_vd_mcmc(arma::vec const& XX,
         }
         // Refresh cached gradients & budget stats after screening updates
         if (sampler != SamplerKind::RWMH) {
-          const int nthreads = std::max(1, cores);
+          [[maybe_unused]] const int nthreads = std::max(1, cores);
 #pragma omp parallel for schedule(static) num_threads(nthreads)
           for (int n = 0; n < N; ++n) {
             ll_olds(n) = eval_ll_grad(n, theta_temp.colptr(n), ds.resp[n],

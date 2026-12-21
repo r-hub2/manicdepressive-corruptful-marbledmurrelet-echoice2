@@ -36,5 +36,5 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
 NeedsCompilation: yes
-Packaged: 2026-12-20 22:48:27 UTC; myself
+Packaged: 2026-12-21 06:04:44 UTC; myself
 Author: Nino Hardt [aut, cre] (ORCID: <https://orcid.org/0000-0001-5215-6216>)

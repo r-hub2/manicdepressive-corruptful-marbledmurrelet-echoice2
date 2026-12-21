@@ -607,7 +607,7 @@ void draw_vd_tau_fast(arma::vec& ll_olds,
                       std::vector<FastRNG>& rngs,
                       int p, int N, int cores) {
   const int K = static_cast<int>(tauconst.n_rows);
-  const int nthreads = std::max(1, cores);
+  [[maybe_unused]] const int nthreads = std::max(1, cores);
 
 #pragma omp parallel num_threads(nthreads)
   {
@@ -728,7 +728,7 @@ void draw_dd_tau_fast(arma::vec& ll_olds,
                       std::vector<FastRNG>& rngs,
                       int p, int N, int cores) {
   const int K = static_cast<int>(tauconst.n_rows);
-  const int nthreads = std::max(1, cores);
+  [[maybe_unused]] const int nthreads = std::max(1, cores);
 
 #pragma omp parallel num_threads(nthreads)
   {
@@ -859,7 +859,7 @@ void taupr_step_fast(arma::vec& ll_olds,
                      std::vector<FastRNG>& rngs,
                      int N, int cores,
                      LLPriceFunc&& eval_ll_pr) {
-  const int nthreads = std::max(1, cores);
+  [[maybe_unused]] const int nthreads = std::max(1, cores);
   const double inv_sd = 1.0 / pr_sd;
 
 #pragma omp parallel for schedule(static) num_threads(nthreads)

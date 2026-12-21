@@ -672,7 +672,7 @@ List loop_ddrspr_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    if(verbose){
@@ -760,7 +760,7 @@ List loop_ddrspr_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -847,7 +847,7 @@ List loop_ddrspr_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -2550,7 +2550,7 @@ List loop_vd_ssQ_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -2638,7 +2638,7 @@ List loop_vd_ssQ_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -2810,7 +2810,7 @@ List loop_vd_ssQ_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -2901,7 +2901,7 @@ List loop_vd_ssQ_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -3079,7 +3079,7 @@ List loop_vd_ssQ_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -3170,7 +3170,7 @@ List loop_vd_ssQ_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -3354,7 +3354,7 @@ List loop_vd_ssQ_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -3535,7 +3535,7 @@ List loop_vd_ssQ_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();
@@ -3987,7 +3987,7 @@ List loop_ddpr_RWMH(vec const& XX,
    //output init
    arma::field<arma::vec>XdL(xdim);
    auto rngs = ec_fast::make_indexed_rngs(R);
-   const int nthreads = std::max(1, cores);
+   [[maybe_unused]] const int nthreads = std::max(1, cores);
    
    //start timer
    startTimer();

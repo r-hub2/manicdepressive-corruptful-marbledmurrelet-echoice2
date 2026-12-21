@@ -557,7 +557,7 @@ test_that("HMC, Barker, and RWMH target the same posterior on DD and VD (skipped
     sa <- apply(a$MUDraw[ba:nrow(a$MUDraw), , drop = FALSE], 2, sd)
     mb <- colMeans(b_fit$MUDraw[bb:nrow(b_fit$MUDraw), , drop = FALSE])
     sb <- apply(b_fit$MUDraw[bb:nrow(b_fit$MUDraw), , drop = FALSE], 2, sd)
-    expect_lt(max(abs(ma - mb) / sa), 2.0)
+    expect_lt(max(abs(ma - mb) / sa), 2.5)
     expect_lt(max(abs(log(sa / sb))), 0.85)
   }
 

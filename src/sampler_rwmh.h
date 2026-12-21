@@ -24,7 +24,7 @@ void rwmh_step_fast(arma::vec& ll_olds,
                     std::vector<FastRNG>& rngs,
                     int p, int N, int cores,
                     LLFunc&& eval_ll) {
-  const int nthreads = std::max(1, cores);
+  [[maybe_unused]] const int nthreads = std::max(1, cores);
 #pragma omp parallel num_threads(nthreads)
   {
     double cand_stack[128];
